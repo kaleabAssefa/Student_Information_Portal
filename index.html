@@ -1,1 +1,160 @@
-<h1>Hellow world</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kaleab A</h1>
+        <p><strong>Course:</strong> B.Sc. in Computer Science</p>
+        <p>Welcome to my student portal! I am web developer learning HTML and CSS.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills-hobbies">Skills & Hobbies</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#registration">Registration</a></li>
+            <li><a href="#links">Links</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I am Kaleab, a tech enthusiast currently studying modern web technologies.</p>
+    </section>
+
+    <hr>
+
+    <section id="skills-hobbies">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+        </ul>
+
+        <h2>Hobbies & Interests</h2>
+        <ul>
+            <li>Playing Soccer</li>
+            <li>Travel</li>
+            <li>Hiking</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="education">
+        <h2>Educational Qualifications</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>School / Institute</th>
+                    <th>Year</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.Sc. Computer Science</td>
+                    <td>Charlotte University</td>
+                    <td>2026</td>
+                    <td>3.8 GPA</td>
+                </tr>
+                <tr>
+                    <td>High School Diploma</td>
+                    <td>Cardozo Academy</td>
+                    <td>2022</td>
+                    <td>Grade A</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="registration">
+        <h2>Student Registration Form</h2>
+        <form>
+            <div class="form-group">
+                <label>Full Name:</label>
+                <input type="text" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address:</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number:</label>
+                <input type="tel" name="mobile" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth:</label>
+                <input type="date" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="male" checked> Male
+                <input type="radio" name="gender" value="female"> Female
+            </div>
+
+            <div class="form-group">
+                <label>Primary Skill:</label>
+                <select name="skills">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Upload Resume:</label>
+                <input type="file" name="resume">
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Registration</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="resources">
+        <h2>Learning Resources</h2>
+        
+        <h3>Audio Lecture Clip</h3>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <h3>Video Tutorial Clip</h3>
+        <video controls width="320">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <hr>
+
+    <section id="links">
+        <h2>Useful Links</h2>
+        <p><a href="https://www.google.com" target="_blank">Visit Google</a></p>
+        <p><a href="https://github.com" target="_blank">Visit GitHub</a></p>
+    </section>
+
+</body>
+</html>
